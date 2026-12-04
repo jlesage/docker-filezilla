@@ -33,7 +33,7 @@ RUN xx-verify \
     /tmp/filezilla-install/usr/bin/filezilla
 
 # Pull base image.
-FROM jlesage/baseimage-gui:alpine-3.20-v4.15.2
+FROM jlesage/baseimage-gui:alpine-3.20-v4.15.3
 
 ARG FILEZILLA_VERSION
 ARG DOCKER_IMAGE_VERSION
